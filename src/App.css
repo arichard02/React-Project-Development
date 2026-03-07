@@ -9,7 +9,7 @@
 
 body {
   font-family: "Nunito Sans", Arial, sans-serif;
-  background-color: #fafafa; /* default light background */
+  background-color: #FFF8E7; /* default light background */
   color: #111;
   transition: background-color 0.3s ease, color 0.3s ease;
   min-width: 320px;
@@ -142,19 +142,23 @@ body.dark-mode .detail-card {
    DETAIL PAGE
 ===================================================== */
 .detail-wrapper {
-  max-width: 1200px;
+  max-width: 800px;
   margin: 80px auto;
   padding: 0 40px;
   display: flex;
   flex-direction: column;
   gap: 40px;
+  background-color: 	#D0B59A;
 }
 
 .detail-card {
   display: grid;
-  grid-template-columns: 1fr 1.5fr 1.5fr;
+  grid-template-columns: 1fr 1.fr 1.5fr;
   gap: 60px;
   align-items: center;
+  background-color: #FFF8E7;
+  margin-bottom: 30px;
+  border-radius: 10px;
 }
 
 .detail-info {
@@ -166,16 +170,18 @@ body.dark-mode .detail-card {
   grid-column: 1;
   grid-row: 1;
   width: 100%;
-  max-width: 500px;
+  max-width: 2%;
   height: auto;
-  border-radius: 10px;
+  border-radius: 30px;
   object-fit: contain;
   box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  
 }
 
 .detailDisplayLeft {
   grid-column: 2;
   grid-row: 1;
+  margin-left: 20px;
 }
 
 .detailDisplayLeft h3 {
@@ -203,13 +209,13 @@ body.dark-mode .detail-card {
 }
 
 .detailBorders {
-  grid-column: 2 / 4;
+  grid-column: 1 / 2;
   grid-row: 2;
   display: flex;
   align-items: center;
   gap: 15px;
   flex-wrap: wrap;
-  margin-top: 20px;
+  margin: 20px;
 }
 
 .detailBorders span {
